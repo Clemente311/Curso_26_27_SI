@@ -2,13 +2,12 @@ i# SI · UT2 — Ficha de taller: montaje y revisión de un ordenador
 
 ## 1. Orden de trabajo
 
-**Fecha:** 16/11/2026  **Puesto:** 1  **Equipo / etiqueta:** 1 
+**Fecha:** 16/11/2026  **Puesto:** 1  **Equipo / etiqueta:** ____________________
 
 **Integrantes del grupo (2 o 3):**
 
 1. Nombre y apellidos: Clemente Gallego Pérez
-2. Nombre y apellidos: Pablo Quiros  Dominguez 
-3. Nombre y apellidos (si procede): __________________________________
+2. Nombre y apellidos: Pablo Quiros Dominguez 
 
 > **Equipo A:** ordenador de prácticas utilizado para el montaje o la revisión. Puede estar averiado; no se exige que arranque.
 >
@@ -25,38 +24,32 @@ i# SI · UT2 — Ficha de taller: montaje y revisión de un ordenador
 **Estado al recibirlo:**
 
 - [x] Completo
+
 - [ ] Faltan piezas
 - [ ] Sucio
 - [ ] Daños visibles
 
 **Síntomas conocidos, piezas ausentes o daños observados:**
 
-Falta una de las bahias traseras.
+Falta una de las bahias traseras
 
 ## 3. Seguridad y preparación · Equipo A
 
 - [x] Equipo desconectado de la corriente y de los periféricos.
 - [ ] Botón de encendido pulsado tras desconectar.
-- [x] Superficie despejada y piezas organizadas.
-- [x] Estado inicial y conexiones fotografiados.
+- [ ] Superficie despejada y piezas organizadas.
+- [ ] Estado inicial y conexiones fotografiados.
 
 **Herramientas utilizadas:** Destornillador de estrella 
 
-**No abráis la fuente ni forcéis piezas.** Ante daños o baterías, avisad al profesor.
-
-## 4. Componentes identificados · Equipo A
-
-Anotad lo que podáis verificar. Si no se distingue, escribid «no identificado».
-
-| Componente | Marca / modelo | Dato observado |
-|---|---|---|
-| Placa base | GYGABYTE (GA-H81M-D2V).| La ranura PCIE esta bacia 
-| Procesador | INTEL PENTIUM 63220 | La pasta térmica estaba fresca
-| RAM | Kington (KUR16N11S8/4), | El siguiente no tenia pegatina (modulos microm)
-| Almacenamiento | WD 500GB (WMC2E8914528)
-| Fuente | POWER MAN 300W (80 PLUS BRONCE)
-| Disipador / ventilador | INTEL STOCK
-| Tarjetas / otros | Sin GPU dedicada y una tarjeta de red Tp link PCI express 300 mbps por s
+**No abráis la fuente ni forcéis piezas118962939885.** Ante daños o baterías, avisad al profesor. ## 4. Componentes identificados · Equipo A Anotad lo que podáis verificar. Si no se distingue, escribid «no identificado». | Componente | Marca / modelo | Dato observado | |---|---|---|
+| Placa base |GYGABYTE (GA-H81M-D2V) |La ranura PCIE esta bacia |
+| Procesador | INTEL PENTIUM 63220 | La pasta térmica estaba fresca | 
+| RAM |Kington (KUR16N11S8/4) | El siguiente no tenia pegatina (modulos microm)|
+| Almacenamiento | WD 500GB (WMC2E8914528) | Sin daños visibles |
+| Fuente | POWER MAN 300W (80 PLUS BRONCE) | Enciende el equipo y no presenta anomalías visibles |
+| Disipador / ventilador | INTEL STOCK | Limpio, bien fijado y funcionando correctamente  |
+| Tarjetas / otros | Sin GPU dedicada y una tarjeta de red Tp link PCI express 300 mbps por s | Tarjeta de red instalada |
 
 ## 5. Conexiones y observaciones · Equipo A
 
@@ -71,10 +64,11 @@ Identificad y marcad las conexiones presentes y comprobadas:
 
 **¿Hay algún cable suelto, conector dañado o conexión que no sepáis identificar?**
 
-Hay cables sobrantes de la fuente de alimentación Sata 
--------------------------------------------------------
+________________________________________________________________________
 
-Fotografías de referencia (nombre de archivo o ubicación):**
+________________________________________________________________________
+
+**Fotografías de referencia (nombre de archivo o ubicación):**
 
 ________________________________________________________________________
 
