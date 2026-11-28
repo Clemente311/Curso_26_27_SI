@@ -42,7 +42,7 @@ Falta una de las bahias traseras
 
 **Herramientas utilizadas:** Destornillador de estrella 
 
-**No abráis la fuente ni forcéis piezas118962939885.** Ante daños o baterías, avisad al profesor.
+**No abráis la fuente ni forcéis piezas.** Ante daños o baterías, avisad al profesor.
 
 ## 4. Componentes identificados ·
 
@@ -71,9 +71,7 @@ Identificad y marcad las conexiones presentes y comprobadas:
 
 **¿Hay algún cable suelto, conector dañado o conexión que no sepáis identificar?**
 
-________________________________________________________________________
 
-________________________________________________________________________
 
 **Fotografías de referencia (nombre de archivo o ubicación):**
 
