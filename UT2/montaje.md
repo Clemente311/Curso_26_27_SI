@@ -42,14 +42,15 @@ Falta una de las bahias traseras
 
 **Herramientas utilizadas:** Destornillador de estrella 
 
-**No abráis la fuente ni forcéis piezas118962939885.** Ante daños o baterías, avisad al profesor. ## 4. Componentes identificados · Equipo A Anotad lo que podáis verificar. Si no se distingue, escribid «no identificado». | Componente | Marca / modelo | Dato observado | |---|---|---|
-| Placa base |GYGABYTE (GA-H81M-D2V) |La ranura PCIE esta bacia |
-| Procesador | INTEL PENTIUM 63220 | La pasta térmica estaba fresca | 
-| RAM |Kington (KUR16N11S8/4) | El siguiente no tenia pegatina (modulos microm)|
-| Almacenamiento | WD 500GB (WMC2E8914528) | Sin daños visibles |
-| Fuente | POWER MAN 300W (80 PLUS BRONCE) | Enciende el equipo y no presenta anomalías visibles |
-| Disipador / ventilador | INTEL STOCK | Limpio, bien fijado y funcionando correctamente  |
-| Tarjetas / otros | Sin GPU dedicada y una tarjeta de red Tp link PCI express 300 mbps por s | Tarjeta de red instalada |
+**No abráis la fuente ni forcéis piezas118962939885.** Ante daños o baterías, avisad al profesor. ## 4. Componentes identificados · Equipo A Anotad lo que podáis verificar. Si no se distingue, escribid «no identificado». | Componente | Marca / modelo | Dato observado | |---|---|---
+
+| Placa base |GYGABYTE (GA-H81M-D2V) |La ranura PCIE esta bacia | |
+| Procesador | INTEL PENTIUM 63220 | La pasta térmica estaba fresca | | 
+| RAM |Kington (KUR16N11S8/4) | El siguiente no tenia pegatina (modulos microm)| |
+| Almacenamiento | WD 500GB (WMC2E8914528) | Sin daños visibles | |
+| Fuente | POWER MAN 300W (80 PLUS BRONCE) | Enciende el equipo y no presenta anomalías visibles | |
+| Disipador / ventilador | INTEL STOCK | Limpio, bien fijado y funcionando correctamente  | |
+| Tarjetas / otros | Sin GPU dedicada y una tarjeta de red Tp link PCI express 300 mbps por s | Tarjeta de red instalada | |
 
 ## 5. Conexiones y observaciones · Equipo A
 
