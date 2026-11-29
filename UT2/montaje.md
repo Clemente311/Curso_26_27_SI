@@ -71,7 +71,7 @@ Identificad y marcad las conexiones presentes y comprobadas:
 
 **¿Hay algún cable suelto, conector dañado o conexión que no sepáis identificar?**
 
-
+Hay cables sueltos de la fuente de alimentacion SATA
 
 **Fotografías de referencia (nombre de archivo o ubicación):**
 
@@ -133,25 +133,25 @@ Una observación no demuestra por sí sola la causa de una avería.
 
 Utilizad vuestro propio ordenador funcional para los siguientes apartados.
 
-**Equipo:** ☐ Portátil  ☐ Sobremesa  ☐ Otro: ___________________________
+**Equipo:** [x] Portátil  [] Sobremesa  [] Otro: ___________________________
 
-**Linux:** ☐ Instalado directamente  ☐ Máquina virtual
+**Linux:** [] Instalado directamente  [x] Máquina virtual
 
-**Sistema operativo y versión:** __________________________________________
+**Sistema operativo y versión:** 
+
+Linux en WSL: [Ubuntu 26.04.1 LTS].
+
+Windows 11 Pro [26H2]
 
 **Si es virtual: sistema anfitrión y programa de virtualización:** ______________
 
 **¿Arranca con normalidad? ¿Qué observáis desde el encendido hasta el inicio?**
 
-________________________________________________________________________
-
-________________________________________________________________________
+El portátil arranca con normalidad. Al encenderlo, realiza las primeras comprobaciones, aparece el logotipo de Lenovo y después se carga el sistema operativo hasta la pantalla de inicio de sesión.
 
 **¿Qué es el POST y en qué se diferencia de la UEFI y del sistema operativo?**
 
-________________________________________________________________________
-
-________________________________________________________________________
+El POST es una comprobación inicial que realiza mi equipo cuando se enciende para revisar que los componentes básicos pueden funcionar. La UEFI es el firmware que inicia mi equipo y organiza el comienzo del arranque (busca desde dónde cargar el sistema. El sistema operativo se carga después y permite usar el ordenador y sus programas)
 
 **¿Habéis accedido a la UEFI o consultado información de ella? ¿Qué dato habéis visto?**
 
