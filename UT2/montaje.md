@@ -12,7 +12,7 @@ i# SI · UT2 — Ficha de taller: montaje y revisión de un ordenador
 > **Equipo A:** ordenador de prácticas utilizado para el montaje o la revisión. Puede estar averiado; no se exige que arranque.
 >
 > **Equipo B:** vuestro propio ordenador funcional. Se utiliza a partir del apartado 9 para analizar el arranque y el hardware desde Linux.
-
+Antes de empezar, organizar�a las piezas y las herramientas, identificar�a los componentes y anotar�a el orden de los pasos para trabajar con m�s cuidado y cometer menos errores.
 ## 2. Recepción e inspección visual · Equipo A
 
 **Trabajo previsto:**
@@ -133,7 +133,7 @@ Una observación no demuestra por sí sola la causa de una avería.
 
 Utilizad vuestro propio ordenador funcional para los siguientes apartados.
 
-**Equipo:** [x] Portátil  [] Sobremesa  [] Otro: ___________________________
+**Equipo:** [x] Portátil  [] Sobremesa  [] Otro: ___________________________Antes de empezar, organizar�a las piezas y las herramientas, identificar�a los componentes y anotar�a el orden de los pasos para trabajar con m�s cuidado y cometer menos errores.
 
 **Linux:** [] Instalado directamente  [x] Máquina virtual
 
@@ -155,9 +155,8 @@ El POST es una comprobación inicial que realiza mi equipo cuando se enciende pa
 
 **¿Habéis accedido a la UEFI o consultado información de ella? ¿Qué dato habéis visto?**
 
-________________________________________________________________________
+Sí, he accedido a la UEFI y he consultado la pestaña de Information. He visto el modelo (Legion Y540-15IRH-PG0), el procesador Intel Core i7-9750H y 16 384 MB de memoria. No he cambiado ningún ajuste todo esta tal y como lo encontre.
 
-________________________________________________________________________
 
 No cambiéis ajustes de UEFI sin indicación del profesor. Si no podéis acceder, indicadlo.
 
@@ -165,39 +164,34 @@ No cambiéis ajustes de UEFI sin indicación del profesor. Si no podéis acceder
 
 Ejecutad `lscpu`. Adjuntad la salida revisada o indicad si el comando falla.
 
-**Modelo / CPU presentada a Linux:** _______________________________________
+**Modelo / CPU presentada a Linux:** Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
 
-**Arquitectura:** ____________________  **CPU lógicas visibles:** ______________
+**Arquitectura:** x86_64    **CPU lógicas visibles:** 12
 
 **¿Qué diferencia hay entre núcleo e hilo? ¿Qué podéis concluir de la salida?**
 
-________________________________________________________________________
-
-________________________________________________________________________
+Un núcleo es una unidad física de procesamiento del procesador y un hilo es una tarea que puede ejecutar. En la salida aparecen 6 núcleos por socket y 2 hilos por núcleo, por eso Linux muestra 12 CPU lógicas. Como estoy usando Linux mediante WSL, estos son los procesadores que Linux ve en ese entorno.
 
 ## 11. Linux: memoria · `free -h`
 
 Adjuntad las salidas de los comandos. Si alguno falla o no está disponible, anotadlo. Antes de entregarlas, ocultad usuarios, nombres de equipo, números de serie y UUID. En una máquina virtual pueden mostrarse recursos virtuales, no el hardware físico completo.
 
-**Memoria total:** ____________________  **Memoria disponible:** ______________
+**Memoria total:** 7,7 GiB  **Memoria disponible:** 7,1 GiB
 
 **¿Qué significa «disponible» y por qué puede diferir de «libre»?**
 
-________________________________________________________________________
-
-________________________________________________________________________
+Es una estimación de la memoria que Linux puede usar sin quedarse sin RAM. Puede incluir memoria usada como caché, que Linux libera cuando la necesitan los programas. Por eso puede ser distinta y que en esta salida es 7,0 GiB.
 
 ## 12. Linux: almacenamiento · `lsblk`
 
-**Disco identificado:** ___________________________________________________
+**Disco identificado:** sdd de 1TB
 
-**Partición y punto de montaje, si aparecen:** ________________________________
+**Partición y punto de montaje, si aparecen:** discos (TYPE: disk) Y El disco sdd aparece montado en /mnt/wslg/distro y /
 
 **Explicad la diferencia entre disco, partición y punto de montaje:**
 
-________________________________________________________________________
+El disco es el dispositivo de almacenamiento completo. Una partición es una división de ese disco. El punto de montaje es la ruta desde la que Linux accede a un sistema de archivos.
 
-________________________________________________________________________
 
 ## 13. Linux: dispositivos · `lspci` y `lsusb`
 
@@ -237,24 +231,18 @@ ________________________________________________________________________
 
 **¿Qué paso fue más difícil y cómo lo resolvisteis?**
 
-________________________________________________________________________
-
-________________________________________________________________________
+Uno de los pasos mas complicados ha sido la practica de desmontage y montage del equipo, ya que era mi primera vez haciendolo que fuy pococ a poco. Al final sacamos la practica adelante haciendo fotos a todo y cada uno de los pasos que hicimos, y salio perfecto
 
 **¿Qué relación existe entre el montaje y la información de Linux? Recordad que son equipos distintos.**
 
-________________________________________________________________________
-
-________________________________________________________________________
+En el montaje pude ver los componentes de un equipo, mientras que Linux muestra información del equipo donde se está ejecutando. En mi caso, Linux funciona mediante WSL, así que algunos datos pueden ser virtuales y no representar directamente el hardware físico del portátil.
 
 **¿Qué haríais de otra manera en un próximo montaje?**
 
-________________________________________________________________________
-
-________________________________________________________________________
+Seguiria un poco la dinamica que aplique antes de empezar, organizaría las piezas y las herramientas, identificaría los componentes y anotaría el orden de los pasos para trabajar con más cuidado y cometer menos errores. Y una cosas muy importante es hacer fotos a cada uno de los pasos 
 
 Antes de entregar:
 
-- [ ] Ficha completa.
-- [ ] Fotos identificadas.
-- [ ] Salidas de Linux revisadas.
+- [x] Ficha completa.
+- [x] Fotos identificadas.
+- [x] Salidas de Linux revisadas.
