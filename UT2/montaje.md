@@ -1,4 +1,6 @@
-i# SI Â· UT2 â€” Ficha de taller: montaje y revisiÃ³n de un ordenador
+
+
+# SI · UT2 - Ficha de taller: montaje y revisión de un ordenador
 
 ## 1. Orden de trabajo
 
@@ -6,19 +8,20 @@ i# SI Â· UT2 â€” Ficha de taller: montaje y revisiÃ³n de un ordenador
 
 **Integrantes del grupo (2 o 3):**
 
-1. Nombre y apellidos: Clemente Gallego PÃ©rez
+1. Nombre y apellidos: Clemente Gallego Pérez
 2. Nombre y apellidos: Pablo Quiros Dominguez 
 
-> **Equipo A:** ordenador de prÃ¡cticas utilizado para el montaje o la revisiÃ³n. Puede estar averiado; no se exige que arranque.
+> **Equipo A:** ordenador de prácticas utilizado para el montaje o la revisión. Puede estar averiado; no se exige que arranque.
 >
 > **Equipo B:** vuestro propio ordenador funcional. Se utiliza a partir del apartado 9 para analizar el arranque y el hardware desde Linux.
 Antes de empezar, organizar¡a las piezas y las herramientas, identificar¡a los componentes y anotar¡a el orden de los pasos para trabajar con m s cuidado y cometer menos errores.
-## 2. RecepciÃ³n e inspecciÃ³n visual Â· Equipo A
+
+## 2. Recepción e inspección visual · Equipo A
 
 **Trabajo previsto:**
 
 - [x] Desmontaje y montaje
-- [ ] RevisiÃ³n / diagnÃ³stico
+- [ ] Revisión / diagnóstico
 - [ ] Otro: ___________________________________
 
 **Estado al recibirlo:**
@@ -27,90 +30,90 @@ Antes de empezar, organizar¡a las piezas y las herramientas, identificar¡a los c
 
 - [ ] Faltan piezas
 - [ ] Sucio
-- [ ] DaÃ±os visibles
+- [ ] Daños visibles
 
-**SÃ­ntomas conocidos, piezas ausentes o daÃ±os observados:**
+**Síntomas conocidos, piezas ausentes o daños observados:**
 
 Falta una de las bahias traseras
 
-## 3. Seguridad y preparaciÃ³n Â· Equipo A
+## 3. Seguridad y preparación · Equipo A
 
-- [x] Equipo desconectado de la corriente y de los perifÃ©ricos.
-- [ ] BotÃ³n de encendido pulsado tras desconectar.
+- [x] Equipo desconectado de la corriente y de los periféricos.
+- [ ] Botón de encendido pulsado tras desconectar.
 - [ ] Superficie despejada y piezas organizadas.
 - [ ] Estado inicial y conexiones fotografiados.
 
 **Herramientas utilizadas:** Destornillador de estrella 
 
-**No abrÃ¡is la fuente ni forcÃ©is piezas.** Ante daÃ±os o baterÃ­as, avisad al profesor.
+**No abrais la fuente ni forcéis piezas.** Ante daños o baterías, avisad al profesor.
 
-## 4. Componentes identificados Â·
+## 4. Componentes identificados : Equipo A
 
-Equipo A: Anotad lo que podÃ¡is verificar. Si no se distingue, escribid Â«no identificadoÂ».
+Equipo A: Anotad lo que podáis verificar. Si no se distingue, escribid «no identificado».
 
 | Componente | Marca / modelo | Dato observado |
 |---|---|---
 | Placa base |GYGABYTE (GA-H81M-D2V) |La ranura PCIE esta bacia |
-| Procesador | INTEL PENTIUM 63220 | La pasta tÃ©rmica estaba fresca | 
+| Procesador | INTEL PENTIUM 63220 | La pasta térmica estaba fresca | 
 | RAM |Kington (KUR16N11S8/4) | El siguiente no tenia pegatina (modulos microm)|
-| Almacenamiento | WD 500GB (WMC2E8914528) | Sin daÃ±os visibles |
-| Fuente | POWER MAN 300W (80 PLUS BRONCE) | Enciende el equipo y no presenta anomalÃ­as visibles |
+| Almacenamiento | WD 500GB (WMC2E8914528) | Sin daños visibles |
+| Fuente | POWER MAN 300W (80 PLUS BRONCE) | Enciende el equipo y no presenta anomalías visibles |
 | Disipador / ventilador | INTEL STOCK | Limpio, bien fijado y funcionando correctamente  |
 | Tarjetas / otros | Sin GPU dedicada y una tarjeta de red Tp link PCI express 300 mbps por s | Tarjeta de red instalada |
 
-## 5. Conexiones y observaciones Â· Equipo A
+## 5. Conexiones y observaciones · Equipo A
 
 Identificad y marcad las conexiones presentes y comprobadas:
 
-- [x] AlimentaciÃ³n de la placa
-- [x] AlimentaciÃ³n de la CPU
+- [x] Alimentación de la placa
+- [x] Alimentación de la CPU
 - [x] Ventilador de la CPU
 - [x] Datos de almacenamiento
-- [x] AlimentaciÃ³n del disco
+- [x] Alimentación del disco
 - [x] Panel frontal
 
-**Â¿Hay algÃºn cable suelto, conector daÃ±ado o conexiÃ³n que no sepÃ¡is identificar?**
+**¿Hay algún cable suelto, conector dañado o conexión que no sepáis identificar?**
 
 Hay cables sueltos de la fuente de alimentacion SATA
 
-**FotografÃ­as de referencia (nombre de archivo o ubicaciÃ³n):**
+**Fotografías de referencia (nombre de archivo o ubicación):**
 
 ________________________________________________________________________
 
-No retirÃ©is la CPU ni el disipador sin indicaciÃ³n del profesor. Si se retira el disipador, consultad sobre limpieza y pasta tÃ©rmica antes de volver a instalarlo.
+No retiréis la CPU ni el disipador sin indicación del profesor. Si se retira el disipador, consultad sobre limpieza y pasta térmica antes de volver a instalarlo.
 
-## 6. Registro del trabajo Â· Equipo A
+## 6. Registro del trabajo · Equipo A
 
-Registrad Ãºnicamente lo que hayÃ¡is hecho; marcad **N/P** si no procede.
+Registrad únicamente lo que hayais hecho; marcad **N/P** si no procede.
 
-| OperaciÃ³n | Hecho | N/P | Foto / observaciones |
+| Operación | Hecho | N/P | Foto / observaciones |
 |---|:---:|:---:|---|
-| Apertura y fotos iniciales | â˜ | â˜ | |
-| DesconexiÃ³n y organizaciÃ³n de cables | â˜ | â˜ | |
-| Desmontaje / montaje de memoria | â˜ | â˜ | |
-| RevisiÃ³n / montaje de almacenamiento | â˜ | â˜ | |
-| CPU y disipador, si se autoriza | â˜ | â˜ | |
-| Tarjetas de expansiÃ³n | â˜ | â˜ | |
-| ReconexiÃ³n y orden de cables | â˜ | â˜ | |
-| Cierre y limpieza del puesto | â˜ | â˜ | |
+| Apertura y fotos iniciales | ¿ | ¿ | |
+| Desconexión y organización de cables | ¿ | ¿ | |
+| Desmontaje / montaje de memoria | ¿ | ¿ | |
+| Revisión / montaje de almacenamiento | ¿ | ¿ | |
+| CPU y disipador, si se autoriza | ¿ | ¿ | |
+| Tarjetas de expansión | ¿ | ¿ | |
+| Reconexión y orden de cables | ¿ | ¿ | |
+| Cierre y limpieza del puesto | ¿ | ¿ | |
 
-## 7. Incidencia o reparaciÃ³n Â· Equipo A
+## 7. Incidencia o reparación · Equipo A
 
-**Problema encontrado / hipÃ³tesis** (si no hay, indicadlo):
-
-________________________________________________________________________
-
-________________________________________________________________________
-
-**AcciÃ³n realizada y resultado observado:**
+**Problema encontrado / hipótesis** (si no hay, indicadlo):
 
 ________________________________________________________________________
 
 ________________________________________________________________________
 
+**Acción realizada y resultado observado:**
+
 ________________________________________________________________________
 
-## 8. ComprobaciÃ³n final Â· Equipo A
+________________________________________________________________________
+
+________________________________________________________________________
+
+## 8. Comprobación final · Equipo A
 
 - [ ] Piezas sujetas.
 - [ ] RAM encajada.
@@ -118,96 +121,97 @@ ________________________________________________________________________
 - [ ] Sin tornillos sueltos.
 - [ ] Ventilador de CPU conectado.
 - [ ] Puesto recogido.
+se perfectamente que has estado bastante jodido de salud mental estos £ltimos meses y eso me jode porque no he estado hay para echarte una mano. Solo puedo decirte que TODO ESTA BIEN
+**¿Encendido autorizado?** SI ¿  NO ¿ 
 
-**Â¿Encendido autorizado?** â˜ SÃ­  â˜ No
-
+**Equipo:** [x] Portátil  [] Sobremesa  [] Otro: ___________________________ Antes de empezar, organizar las piezas y las herramientas, identificar los componentes y anotar el orden de los pasos para trabajar con mas cuidado y cometer menos errores.
 **Resultado / motivo:** ___________________________________________________
 
 ________________________________________________________________________
 
-Una observaciÃ³n no demuestra por sÃ­ sola la causa de una averÃ­a.
+Una observación no demuestra por sí sola la causa de una avería.
 
 ---
 
-## 9. IdentificaciÃ³n y arranque Â· Equipo B
+## 9. Identificación y arranque · Equipo B
 
 Utilizad vuestro propio ordenador funcional para los siguientes apartados.
 
-**Equipo:** [x] PortÃ¡til  [] Sobremesa  [] Otro: ___________________________Antes de empezar, organizar¡a las piezas y las herramientas, identificar¡a los componentes y anotar¡a el orden de los pasos para trabajar con m s cuidado y cometer menos errores.
+**Equipo:** [x] Portátil  [] Sobremesa  [] Otro: ___________________________ 
 
-**Linux:** [] Instalado directamente  [x] MÃ¡quina virtual
+**Linux:** [] Instalado directamente  [x] Máquina virtual
 
-**Sistema operativo y versiÃ³n:** 
+**Sistema operativo y versión:** 
 
 Linux en WSL: [Ubuntu 26.04.1 LTS].
 
 Windows 11 Pro [26H2]
 
-**Si es virtual: sistema anfitriÃ³n y programa de virtualizaciÃ³n:** ______________
+**Si es virtual: sistema anfitrión y programa de virtualización:** ______________
 
-**Â¿Arranca con normalidad? Â¿QuÃ© observÃ¡is desde el encendido hasta el inicio?**
+**¿Arranca con normalidad? ¿Qué observáis desde el encendido hasta el inicio?**
 
-El portÃ¡til arranca con normalidad. Al encenderlo, realiza las primeras comprobaciones, aparece el logotipo de Lenovo y despuÃ©s se carga el sistema operativo hasta la pantalla de inicio de sesiÃ³n.
+El portátil arranca con normalidad. Al encenderlo, realiza las primeras comprobaciones, aparece el logotipo de Lenovo y después se carga el sistema operativo hasta la pantalla de inicio de sesión.
 
-**Â¿QuÃ© es el POST y en quÃ© se diferencia de la UEFI y del sistema operativo?**
+**¿Qué es el POST y en qué se diferencia de la UEFI y del sistema operativo?**
 
-El POST es una comprobaciÃ³n inicial que realiza mi equipo cuando se enciende para revisar que los componentes bÃ¡sicos pueden funcionar. La UEFI es el firmware que inicia mi equipo y organiza el comienzo del arranque (busca desde dÃ³nde cargar el sistema. El sistema operativo se carga despuÃ©s y permite usar el ordenador y sus programas)
+El POST es una comprobación inicial que realiza mi equipo cuando se enciende para revisar que los componentes básicos pueden funcionar. La UEFI es el firmware que inicia mi equipo y organiza el comienzo del arranque (busca desde dónde cargar el sistema. El sistema operativo se carga después y permite usar el ordenador y sus programas)
 
-**Â¿HabÃ©is accedido a la UEFI o consultado informaciÃ³n de ella? Â¿QuÃ© dato habÃ©is visto?**
+**¿Habéis accedido a la UEFI o consultado información de ella? ¿Qué dato habéis visto?**
 
-SÃ­, he accedido a la UEFI y he consultado la pestaÃ±a de Information. He visto el modelo (Legion Y540-15IRH-PG0), el procesador Intel Core i7-9750H y 16 384 MB de memoria. No he cambiado ningÃºn ajuste todo esta tal y como lo encontre.
+he accedido a la UEFI y he consultado la pestaña de Información. He visto el modelo (Legion Y540-15IRH-PG0), el procesador Intel Core i7-9750H y 16 384 MB de memoria. No he cambiado ningún ajuste, todo esta tal y como lo encontre.
 
 
-No cambiÃ©is ajustes de UEFI sin indicaciÃ³n del profesor. Si no podÃ©is acceder, indicadlo.
+No cambiéis ajustes de UEFI sin indicación del profesor. Si no podéis acceder, indicadlo.
 
-## 10. Linux: procesador Â· `lscpu`
+## 10. Linux: procesador · `lscpu`
 
 Ejecutad `lscpu`. Adjuntad la salida revisada o indicad si el comando falla.
 
 **Modelo / CPU presentada a Linux:** Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
 
-**Arquitectura:** x86_64    **CPU lÃ³gicas visibles:** 12
+**Arquitectura:** x86_64    **CPU lógicas visibles:** 12
 
-**Â¿QuÃ© diferencia hay entre nÃºcleo e hilo? Â¿QuÃ© podÃ©is concluir de la salida?**
+**¿Qué diferencia hay entre núcleo e hilo? ¿Qué podéis concluir de la salida?**
 
-Un nÃºcleo es una unidad fÃ­sica de procesamiento del procesador y un hilo es una tarea que puede ejecutar. En la salida aparecen 6 nÃºcleos por socket y 2 hilos por nÃºcleo, por eso Linux muestra 12 CPU lÃ³gicas. Como estoy usando Linux mediante WSL, estos son los procesadores que Linux ve en ese entorno.
+Un núcleo es una unidad física de procesamiento del procesador y un hilo es una tarea que puede ejecutar. En la salida aparecen 6 núcleos por socket y 2 hilos por núcleo, por eso Linux muestra 12 CPU lógicas. Como estoy usando Linux mediante WSL, estos son los procesadores que Linux ve en ese entorno.
 
-## 11. Linux: memoria Â· `free -h`
+## 11. Linux: memoria · `free -h`
 
-Adjuntad las salidas de los comandos. Si alguno falla o no estÃ¡ disponible, anotadlo. Antes de entregarlas, ocultad usuarios, nombres de equipo, nÃºmeros de serie y UUID. En una mÃ¡quina virtual pueden mostrarse recursos virtuales, no el hardware fÃ­sico completo.
+Adjuntad las salidas de los comandos. Si alguno falla o no está disponible, anotadlo. Antes de entregarlas, ocultad usuarios, nombres de equipo, números de serie y UUID. En una máquina virtual pueden mostrarse recursos virtuales, no el hardware físico completo.
 
 **Memoria total:** 7,7 GiB  **Memoria disponible:** 7,1 GiB
 
-**Â¿QuÃ© significa Â«disponibleÂ» y por quÃ© puede diferir de Â«libreÂ»?**
+**¿Qué significa «disponible» y por qué puede diferir de «libre»?**
 
-Es una estimaciÃ³n de la memoria que Linux puede usar sin quedarse sin RAM. Puede incluir memoria usada como cachÃ©, que Linux libera cuando la necesitan los programas. Por eso puede ser distinta y que en esta salida es 7,0 GiB.
+Es una estimación de la memoria que Linux puede usar sin quedarse sin RAM. Puede incluir memoria usada como caché, que Linux libera cuando la necesitan los programas. Por eso puede ser distinta y que en esta salida es 7,0 GiB.
 
-## 12. Linux: almacenamiento Â· `lsblk`
+## 12. Linux: almacenamiento · `lsblk`
 
 **Disco identificado:** sdd de 1TB
 
-**ParticiÃ³n y punto de montaje, si aparecen:** discos (TYPE: disk) Y El disco sdd aparece montado en /mnt/wslg/distro y /
+**Partición y punto de montaje, si aparecen:** discos (TYPE: disk) Y El disco sdd aparece montado en /mnt/wslg/distro y /
 
-**Explicad la diferencia entre disco, particiÃ³n y punto de montaje:**
+**Explicad la diferencia entre disco, partición y punto de montaje:**
 
-El disco es el dispositivo de almacenamiento completo. Una particiÃ³n es una divisiÃ³n de ese disco. El punto de montaje es la ruta desde la que Linux accede a un sistema de archivos.
+El disco es el dispositivo de almacenamiento completo. Una partición es una división de ese disco. El punto de montaje es la ruta desde la que Linux accede a un sistema de archivos.
 
 
-## 13. Linux: dispositivos Â· `lspci` y `lsusb`
+## 13. Linux: dispositivos · `lspci` y `lsusb`
 
-**Dispositivo 1 y funciÃ³n:** ________________________________________________
+**Dispositivo 1 y función:** ________________________________________________
 
-**Dispositivo 2 y funciÃ³n:** ________________________________________________
+**Dispositivo 2 y función:** ________________________________________________
 
-**Â¿Por quÃ© podrÃ­a no aparecer un componente fÃ­sico o mostrarse de otra forma en una mÃ¡quina virtual?**
-
-________________________________________________________________________
+**¿Por qué podra no aparecer un componente físico o mostrarse de otra forma en una máquina virtual?**
 
 ________________________________________________________________________
 
-## 14. Duda tÃ©cnica y uso crÃ­tico de IA
+________________________________________________________________________
 
-PodÃ©is usar una IA de Internet. No compartÃ¡is datos personales ni informaciÃ³n privada del centro. Sin acceso a IA, resolved la duda con una fuente tÃ©cnica.
+## 14. Duda técnica y uso crítico de IA
+
+Podéis usar una IA de Internet. No compartáis datos personales ni información privada del centro. Sin acceso a IA, resolved la duda con una fuente técnica.
 
 **Herramienta utilizada y fecha:** __________________________________________
 
@@ -215,31 +219,31 @@ PodÃ©is usar una IA de Internet. No compartÃ¡is datos personales ni informaciÃ³n
 
 ________________________________________________________________________
 
-**Respuesta resumida y afirmaciÃ³n concreta que decidisteis comprobar:**
+**Respuesta resumida y afirmación concreta que decidisteis comprobar:**
 
 ________________________________________________________________________
 
 ________________________________________________________________________
 
-**Fuente tÃ©cnica o prueba utilizada y resultado:** confirmada / corregida / no verificada.
+**Fuente técnica o prueba utilizada y resultado:** confirmada / corregida / no verificada.
 
 ________________________________________________________________________
 
 ________________________________________________________________________
 
-## 15. ValoraciÃ³n y entrega
+## 15. Valoración y entrega
 
-**Â¿QuÃ© paso fue mÃ¡s difÃ­cil y cÃ³mo lo resolvisteis?**
+**¿Qué paso fue más difícil y cómo lo resolvisteis?**
 
-Uno de los pasos mas complicados ha sido la practica de desmontage y montage del equipo, ya que era mi primera vez haciendolo que fuy pococ a poco. Al final sacamos la practica adelante haciendo fotos a todo y cada uno de los pasos que hicimos, y salio perfecto
+Uno de los pasos mas complicados ha sido la practica de desmontage y montage del equipo, ya que era mi primera vez haciendolo y tuve que hacerlo poco a poco. Al final sacamos la practica adelante haciendo fotos a todo y cada uno de los pasos que hicimos, y salio perfecto
 
-**Â¿QuÃ© relaciÃ³n existe entre el montaje y la informaciÃ³n de Linux? Recordad que son equipos distintos.**
+**¿Qué relación existe entre el montaje y la información de Linux? Recordad que son equipos distintos.**
 
-En el montaje pude ver los componentes de un equipo, mientras que Linux muestra informaciÃ³n del equipo donde se estÃ¡ ejecutando. En mi caso, Linux funciona mediante WSL, asÃ­ que algunos datos pueden ser virtuales y no representar directamente el hardware fÃ­sico del portÃ¡til.
+En el montaje pude ver los componentes de un equipo, mientras que Linux muestra información del equipo donde se está ejecutando. En mi caso, Linux funciona mediante WSL, que algunos datos pueden ser virtuales y no representar directamente el hardware físico del portátil.
 
-**Â¿QuÃ© harÃ­ais de otra manera en un prÃ³ximo montaje?**
+**¿Qué haríais de otra manera en un próximo montaje?**
 
-Seguiria un poco la dinamica que aplique antes de empezar, organizarÃ­a las piezas y las herramientas, identificarÃ­a los componentes y anotarÃ­a el orden de los pasos para trabajar con mÃ¡s cuidado y cometer menos errores. Y una cosas muy importante es hacer fotos a cada uno de los pasos 
+Seguiria un poco la dinamica que aplique antes de empezar, organizar las piezas y las herramientas, identificar los componentes y anotar el orden de los pasos para trabajar con más cuidado y cometer menos errores. Y una cosas muy importante es hacer fotos a cada uno de los pasos 
 
 Antes de entregar:
 
